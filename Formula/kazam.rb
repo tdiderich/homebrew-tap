@@ -1,8 +1,8 @@
 class Kazam < Formula
   desc "Agent workspace and static site generator — one Rust binary, no dependencies"
   homepage "https://tdiderich.github.io/kazam/"
-  url "https://github.com/tdiderich/kazam/archive/refs/tags/v1.31.0.tar.gz"
-  sha256 "8b577f82e798bfc5e320d8f18dacbf90eb5af9476e977c86dfef66457fe1425b"
+  url "https://github.com/tdiderich/kazam/archive/refs/tags/v1.34.0.tar.gz"
+  sha256 "40c0a25bc437d93320cbfdf475c621ff8833fe0c96cd1f2462d81754506c32ba"
   license "MIT"
   head "https://github.com/tdiderich/kazam.git", branch: "main"
 
